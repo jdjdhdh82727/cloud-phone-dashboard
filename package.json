@@ -1,0 +1,15 @@
+{
+  "name": "cloud-phone-dashboard",
+  "version": "1.0.0",
+  "description": "Cloud Android OS Dashboard in Express",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node api/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
